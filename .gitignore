@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data and intermediate outputs
+af_verified/
+af_out/
+testData/
+toolCode/
+preview/
+dataset*/
+sweep_out/
+runs/
+model_archive/
+checkpoints/
+*.csv
+*.faa
+*.fasta
+*.gff
+*.gff3
+*.hmm
+*.tbl
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# Logs and scratch files
+*.log
+_tmp_*
+nohup.out
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.screenshots/
+.idea/
+.vscode/
