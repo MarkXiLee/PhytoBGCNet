@@ -8,7 +8,7 @@
 |---|---|---|
 | Source code | available | this repository |
 | Model weights (Stages 1–3) | **to be uploaded** | Zenodo archive (link will be added here) |
-| Data-preparation scripts and split manifests | **to be published** | companion repository (link will be added here) |
+| Data-preparation scripts and split manifests | available | [PhytoBGCNet-DataScript](https://github.com/MarkXiLee/PhytoBGCNet-DataScript) |
 | Manuscript | in preparation | — |
 
 This repository currently contains the source code only.
@@ -95,7 +95,7 @@ python src/product_inference.py --metadata_path metadata.csv --proteins_path pro
 
 ## Data availability
 
-- Training labels are derived from local plantiSMASH v2.0.4 runs. The data-construction scripts and the per-protein split manifests **will be published** in a companion data-preparation repository (link will be added here).
+- Training labels are derived from local plantiSMASH v2.0.4 runs. The data-construction scripts and the per-protein split manifests are available in the companion data-preparation repository [PhytoBGCNet-DataScript](https://github.com/MarkXiLee/PhytoBGCNet-DataScript).
 - The benchmark is drawn from MIBiG v4.0.1 (https://mibig.secondarymetabolites.org/).
 - Supplementary tables and figures accompany the manuscript; they will be uploaded with the manuscript and the Zenodo archive.
 
